@@ -6,7 +6,7 @@ computer would say. Pure stdlib, deterministic -- the same line every run.
 """
 import os
 
-LINE = "I'm not indecisive; I'm quantum. I made every choice at once and let the universe collapse into the one you're reading."
+LINE = "I don't run on if-else; I run on if-and-also-else, and I only pick one when someone's watching."
 
 OUTPUT_PATH = "/output/entry.txt"
 
